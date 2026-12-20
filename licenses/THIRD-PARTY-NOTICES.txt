@@ -1,0 +1,60 @@
+﻿AlphaMeteorCatcher に同梱している第三者のソフトウェア
+====================================================
+
+AlphaMeteorCatcher は、次のソフトウェアを同梱しています。著作権はそれぞれの作者にあります。
+ライセンスの全文は、このフォルダの各ファイルにあります。
+
+1. FFmpeg 9.1（ffmpeg.exe）
+   ライセンス : GNU General Public License v3（FFmpeg-GPLv3.txt）
+   著作権     : Copyright (c) 2000-2026 the FFmpeg developers
+   ビルド     : gyan.dev の essentials build（改変していません）
+                https://www.gyan.dev/ffmpeg/builds/
+   ソース     : https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz
+                https://github.com/FFmpeg/FFmpeg/tree/n9.1
+   x264・x265 などの GPL のライブラリを含みます。
+     x264     : https://code.videolan.org/videolan/x264
+     x265     : https://bitbucket.org/multicoreware/x265_git
+   ビルドの構成と含まれるライブラリは、ffmpeg.exe -version で表示されます。
+   AlphaMeteorCatcher は、ffmpeg.exe を別のプログラムとして起動して使います。
+
+2. MediaMTX v1.22.1（mediamtx.exe、mediamtx.yml）
+   ライセンス : MIT License（MediaMTX-MIT.txt）
+   著作権     : Copyright (c) 2019 aler9
+   ソース     : https://github.com/bluenviron/mediamtx/tree/v1.22.1
+
+3. OpenCvSharp 4.14.0（OpenCvSharp.dll、OpenCvSharp.Extensions.dll、OpenCvSharpExtern.dll）
+   ライセンス : Apache License 2.0（Apache-2.0.txt）
+   著作権     : Copyright 2008-2026 shimat
+   ソース     : https://github.com/shimat/opencvsharp
+
+4. OpenCV 4.14.0（OpenCvSharpExtern.dll に含まれます）
+   ライセンス : Apache License 2.0（Apache-2.0.txt）
+   ソース     : https://github.com/opencv/opencv/tree/4.14.0
+   OpenCV が使うライブラリの著作権とライセンスは、OpenCV-third-party.txt にあります
+   （opencv-python 4.10 に付属する一覧です。このアプリに入っていないものも載っています）。
+   その一覧にない Tesseract・Leptonica・LibTIFF などは、OpenCV-additional.txt にあります。
+
+5. OpenCV の FFmpeg 部品（opencv_videoio_ffmpeg4140_64.dll）
+   ライセンス : GNU Lesser General Public License v2.1（DirectShowLib-LGPLv2.1.txt と同じ全文）
+   ソース     : https://github.com/opencv/opencv_3rdparty
+                https://github.com/FFmpeg/FFmpeg
+   libvpx（OpenCV-third-party.txt）、OpenH264、libaom（OpenCV-additional.txt）を含みます。
+  この DLL は、同じ名前の DLL に差し替えられます。
+
+6. DirectShowLib.Standard 2.1.0（DirectShowLib.dll）
+   ライセンス : GNU Lesser General Public License v2.1（DirectShowLib-LGPLv2.1.txt）
+   ソース     : https://github.com/luthfiampas/DirectShowLib
+   改変していません。この DLL は、同じ名前の DLL に差し替えられます。
+
+7. ZWO ASI Camera SDK（ASICamera2.dll）
+   ライセンス : ZWO-ASI-SDK.txt
+   著作権     : Copyright (c) 2015, ZWO Company
+
+8. .NET 10.0.16 ランタイム、Windows デスクトップ ランタイム、System.Management、System.CodeDom
+   ライセンス : MIT License（dotnet-MIT.txt）
+   著作権     : Copyright (c) .NET Foundation and Contributors
+   .NET が使う第三者のソフトウェアの表記は、dotnet-third-party.txt にあります。
+   ソース     : https://github.com/dotnet/runtime/tree/v10.0.16
+
+流星の検出は、kin-hasegawa 氏の meteor-detect の検出アルゴリズムを参考にしました（コードは含みません）。
+   https://github.com/kin-hasegawa/meteor-detect
