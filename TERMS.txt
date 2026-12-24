@@ -1,8 +1,8 @@
 ﻿AlphaMeteorCatcher 利用条件
 ===========================
 
-作者 : 前川 博史
-Copyright (c) 2026 前川 博史
+作者 : Hirofumi Maekawa
+Copyright (c) 2026 Hirofumi Maekawa
 
 1. 利用料
    このソフトウェアは無料で使えます。
@@ -18,7 +18,7 @@ Copyright (c) 2026 前川 博史
 
 4. 動作の確認について
    作者の手持ちの機材でしか試験していません。
-     カメラ       : ATOM Cam2、ZWO ASI662MC、ASI294MC、ASI294MM、
+     カメラ       : ATOM Cam2、ZWO ASI662MC、ASI294MC、ASI294MM Pro、
                     Sony ZV-E1、α7R V など
      キャプチャ   : UGREEN 15389（HDMI）
    これ以外のカメラや機器、PC では、正しく動かないことがあります。
